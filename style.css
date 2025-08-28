@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;    
+}
+
+/* .body-cover{
+     background-color: #ffffff;  
+} */
+
+.main-container1{
+    background-color: #91a3b0 ;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+.container-1{
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+} 
+
+.home-btn{
+    color: black;
+}
+
+.form-control{
+    width: 450px;
+    height: 35px;
+}
+
+.card-tag .card-item:hover {
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+} 
+
+.navbar-nav .nav-link:hover{
+    color: black;
+}
+
+.sub-card h4{
+    margin-top: 1%;
+    margin-bottom: 2%;
+    padding: 10px 10px 10px 20px;
+}
+
+.inside-container h4{
+    margin-top: 2%;
+    padding: 20px 0 0 10px;
+    margin-bottom: 2%;
+}
+
+.deal-container h4{
+    margin-top: 1%;
+    margin-bottom: 1%;
+    padding: 10px 10px 10px 20px;
+}
+
+.highlight-services{
+    width: 70%;
+}
+
+.carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: white ;
+            /* This creates pure red (#FF0000 equivalent) */
+        }
+
+.carousel-control-prev,
+        .carousel-control-next {
+            background-color: rgba(255, 255, 255, 0.3);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .carousel-control-next{
+            margin-right: 1.3rem;
+        }
+        .search-box{
+            display: block;
+        }
+        .search-icon{
+            display: none;
+            font-size: 25px;
+        }
+  
+@media (max-width: 992px){
+    .form-control{
+        width: 250px;
+    }
+    .poster-box{
+            display: flex;
+            flex-direction: column;
+        }
+        .poster-box-1{
+            width: 100%;
+            order: 2;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .poster-box-2{
+            width: 100%;
+            order: 1;
+        }
+        .main-box{
+            padding-left: 0;
+        }
+}     
+
+@media (max-width: 768px){
+    .form-control{
+        width: 200px;
+    }
+    .search-box{
+            display: none;
+        }
+        .search-icon{
+            display: block;
+            font-size: 25px;
+        }
+        .highlight-services{
+            width: 100%;
+        }
+        
+}
+
+@media (max-width: 576px){
+    .form-control{
+        display: none;
+    }
+    .container{
+        max-width: 100vw;
+    }
+}

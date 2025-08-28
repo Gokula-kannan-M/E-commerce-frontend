@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> MiniBazaar - Contact Us</title>
+  <!-- Bootstrap CSS -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"> 
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"rel="stylesheet">
+  <style>
+    body {
+      background-color: white;
+      font-family: 'Poppins', sans-serif;  
+    }
+    .hero {
+        margin-top: 5%;
+      background: black;
+      color: #fff;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .card {
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .contract-btn{
+      color: black;
+    }
+
+*{
+    box-sizing: border-box;
+}
+
+.container-1{
+    background-color: #ffffff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+} 
+
+.form-control{
+    width: 450px;
+    height: 35px;
+}
+
+.navbar-nav .nav-link:hover{
+    color: black;
+
+}
+
+        .search-box{
+            display: block;
+        }
+        .search-icon{
+            display: none;
+            font-size: 25px;
+        }
+  
+@media (max-width: 992px){
+    .form-control{
+        width: 250px;
+    }
+    
+}     
+
+@media (max-width: 768px){
+    .form-control{
+        width: 200px;
+    }
+    .search-box{
+            display: none;
+        }
+        .search-icon{
+            display: block;
+            font-size: 25px;
+        }
+       
+        
+}
+
+@media (max-width: 576px){
+    .form-control{
+        display: none;
+    }
+    .container{
+        max-width: 100vw;
+    }
+}
+  </style>
+</head>
+<body>
+
+    <nav class="container-1 navbar navbar-expand-xl position-fixed top-0 bottom-1 end-0 start-0 py-0 z-1">
+            <div class=" container">
+                <a href="#" class="navbar-brand">
+                    <img src="./images/logo111.png" style="width: 100px; height: 60px;">
+                </a>
+
+                <form class="form-class d-flex" style="margin-left: 5%;">
+                    <input class="form-control me-2" style=" border: 1px solid black;"
+                        type="search" placeholder="Search" aria-label="Search">
+                    <!-- <i class="bi bi-search" style="width: 40px; height: 40px;"></i> -->
+                    <button class="search-box btn btn-dark" style="height: 35px;" type="submit">Search</button>
+                    <i class="search-icon bi bi-search"></i>
+                </form>
+
+                <button class="navbar-toggler" data-bs-target="#links" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div id="links" class="collapse navbar-collapse justify-content-end">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a href="ecommerce.html" class="nav-link ms-0">
+                                <h6 class="home-btn"> Home </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link ms-2">
+                                <h6 class="contract-btn"> Contact </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link ms-2">
+                                <h6> About </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="signup.html" target="_blank" class="nav-link ms-2">
+                                <h6> <u>Sign Up </u> </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="likedpage.html" class="nav-link ms-2">
+                                <i class="bi bi-heart" style="font-size: 20px; display: flex; align-items: center;"></i>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="cardPage.html" class="nav-link ms-2">
+                                <i class="bi bi-bag" style="font-size: 20px; display: flex; align-items: center;"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Contact MiniBazaar</h1>
+    <p>Your trusted e-commerce partner – we’re here to help!</p>
+  </section>
+
+  <div class="container my-5">
+
+    <!-- Contact Cards -->
+    <h2 class="text-black mb-4">Get in Touch</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3 text-center">
+          <h5>Customer Support</h5>
+          <p>Help with orders, returns, or delivery.</p>
+          <p><strong>Phone:</strong> <a href="tel:1800123456">1800-123-456</a></p>
+          <p><strong>Email:</strong> <a href="mailto:support@minibazaar.com">support@minibazaar.com</a></p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 text-center h-100">
+          <h5>Business & Sales</h5>
+          <p>Sell on MiniBazaar or explore partnerships.</p>
+          <p><strong>Email:</strong> <a href="mailto:business@minibazaar.com">business@minibazaar.com</a></p>
+        </div>
+      </div>
+      <div class="col-md-4" >
+        <div class="card p-3 text-center h-100">
+          <h5>Press Enquiries</h5>
+          <p>Media interviews & brand assets.</p>
+          <p><strong>Email:</strong> <a href="mailto:press@minibazaar.com">press@minibazaar.com</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="my-5">
+      <h2 class="text-black mb-4">Send Us a Message</h2>
+      <div class="card p-4">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject" placeholder="Reason for contacting" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Write your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Office Map -->
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card p-4  h-100">
+          <h2 class="text-black">Our Office</h2>
+          <p><strong>MiniBazaar Pvt. Ltd.</strong></p>
+          <p>123 Commerce Street, Tech City, Coimbatore, Tamilnadu 641001, India</p>
+          <p><strong>Phone:</strong> 1800-123-456</p>
+          <p><strong>Email:</strong> info@minibazaar.com</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h2 class="text-black">Find Us</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119121.65993784422!2d76.88483286798547!3d11.01395778797012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e1!3m2!1sen!2sin!4v1756050711724!5m2!1sen!2sin" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container-fluid col-12" style=" background-color: #91a3b0 ;">
+            <div class="deal-container row justify-content-center pt-5 mb-3" style="font-size: 14px;">
+
+                <div class=" ms-1 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> ABOUT </div>
+                    <b>Contact Us</b><br>
+                    <b>About Us</b><br>
+                    <b>Careers</b><br>
+                    <b>MiniBazaar Stories</b><br>
+                    <b>Press</b><br>
+                    <b>Corporation Information</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> GROUP COMPANIES </div>
+                    <b>Myntre</b><br>
+                    <b>Cleartrip</b><br>
+                    <b>Shopsy</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> HELP </div>
+                    <b>Payments</b><br>
+                    <b>Shipping</b><br>
+                    <b>Cancellation & Returns</b><br>
+                    <b>FAQ</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> CONSUMER POLICY </div>
+                    <b>Cancellation & Returns</b><br>
+                    <b>Terms Of Use</b><br>
+                    <b>Security</b><br>
+                    <b>Privacy</b><br>
+                    <b>Sitemap</b><br>
+                    <b>Grievance Redressal</b><br>
+                    <b>EPR Compliance</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> Mail Us: </div>
+                    <b style="font-weight: 530;">MiniBazaar Private Limited,</b><br>
+                    <b style="font-weight: 530;">123 Commerce Street,</b><br>
+                    <b style="font-weight: 530;">Tech City, Coimbatore,</b><br>
+                    <b style="font-weight: 530;">Tamilnadu 641001, India</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> Registered Office Address: </div>
+                    <b style="font-weight: 530;">MiniBazaar Private Limited,</b><br>
+                    <b style="font-weight: 530;">123 Commerce Street,</b><br>
+                    <b style="font-weight: 530;">Tech City, Coimbatore,</b><br>
+                    <b style="font-weight: 530;">Tamilnadu 641001, India</b><br>
+                    <b style="font-weight: 530;">Telephone: <a href="#" style="text-decoration: none;">044-21034582</a>
+                        / <a href="#" style="text-decoration: none;">044-02382013</a></b><br>
+                </div>
+
+            </div>
+            <br>
+
+
+            <div class="container-fluid">
+                <div class="row justify-content-center" style="font-size: 14px;">
+                    Copyright © 2025 minibazaar, Inc.
+                </div>
+            </div>
+            <br>
+        </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

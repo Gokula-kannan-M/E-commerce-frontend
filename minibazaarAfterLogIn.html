@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniBazaar</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">  
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="body-cover">
+
+        <nav class="container-1 navbar navbar-expand-xl position-fixed top-0 bottom-1 end-0 start-0 py-0 z-1">
+            <div class=" container">
+                <a href="#" class="navbar-brand">
+                    <img src="./images/logo111.png" style="width: 100px; height: 60px;">
+                </a>
+
+                <form class="form-class d-flex" style="margin-left: 5%;">
+                    <input class="form-control me-2" style=" border: 1px solid black;"
+                        type="search" placeholder="Search" aria-label="Search">
+                    <!-- <i class="bi bi-search" style="width: 40px; height: 40px;"></i> -->
+                    <button class="search-box btn btn-dark" style="height: 35px;" type="submit">Search</button>
+                    <i class="search-icon bi bi-search"></i>
+                </form>
+
+                <button class="navbar-toggler" data-bs-target="#links" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div id="links" class="collapse navbar-collapse justify-content-end">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a href="ecommerce.html" class="nav-link ms-0">
+                                <h6 class="home-btn"> Home </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link ms-2">
+                                <h6> Contact </h6>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link ms-2">
+                                <h6> About </h6>
+                            </a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="likedpage.html" class="nav-link ms-2">
+                                <i class="bi bi-heart" style="font-size: 20px; display: flex; align-items: center;"></i>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="cardPage.html" class="nav-link ms-2">
+                                <i class="bi bi-bag" style="font-size: 20px; display: flex; align-items: center;"></i>
+                            </a>
+                        </li>
+
+                        <li class="nav-item" >
+                            <a href="signup.html" target="_blank" class="nav-link ms-2 ">
+                                <i class="bi bi-person-circle account-btn" style="display: flex; align-items: center; justify-content: center; font-size: 23px;"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="main-container1 container mx-auto mb-3 rounded-2"style=" width: 1500px; ">
+
+            <div class="card-tag row justify-content-center" style="margin-top: 90px;">
+
+            <!-- carousel start -->
+                <div id="carouselExample5" class="carousel slide">
+                    <div class="carousel-inner">
+                        <!-- carousel-1 -->
+                        <div class="carousel-item active">
+                            <div class="d-flex justify-content-center gap-3 py-3 overflow-visible">
+
+                                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px; ">
+                                    <div class="card-header" style="background: none; border: none;">
+                                        <img src="./images/offer (1).jpg" class="card-img-top mt-2" alt="">
+                                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Offers </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/sportshoes (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Shoes </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/phone (2).jpg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Phones </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/shirts (1).jpg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Shirts </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/headphones (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Headphones </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2 " style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/furniture.jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Furnitures </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/Electronics (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Electronics </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/groceries (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Groceries </b>
+                        </div>
+                    </div>
+                    
+                </div>
+                            </div>
+                            
+
+                
+                        </div>
+                         <!-- carousel-2 -->
+                        <div class="carousel-item">
+                            <div class="d-flex justify-content-center gap-3 py-3 overflow-visible">
+
+                                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px; ">
+                                    <div class="card-header" style="background: none; border: none;">
+                                        <img src="./images/offer (1).jpg" class="card-img-top mt-2" alt="">
+                                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Offers </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/sportshoes (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Shoes </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/phone (2).jpg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Phones </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/shirts (1).jpg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Shirts </b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/headphones (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Headphones </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/furniture.jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Furnitures </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/Electronics (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Electronics </b>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-item col-sm-3 col-md-2" style="width:120px; height: 130px;">
+                    <div class="card-header" style="background: none; border: none;">
+                        <img src="./images/groceries (1).jpeg" class="card-img-top mt-2" alt="">
+                    </div>
+                    
+                    <div class="card-body p-0">
+                        <div class="card-title text-center">
+                            <b style="font-size: 14px;"> Groceries </b>
+                        </div>
+                    </div>
+                    
+                </div>
+                            </div>
+                        </div>
+                         <!-- carousel-3 -->
+                        <!-- <div class="carousel-item">
+                            <img src="..." class="d-block w-100" alt="...">
+                        </div> -->
+                    </div>
+                    <button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample5" data-bs-slide="prev" style="margin-left: 1.3rem;">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample5" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            <!-- carousel end -->
+
+                
+
+            </div>
+        </div>
+
+        <div class="container col-12 px-0">
+
+            <img class=" rounded-2" src="./images/add-img.png" alt="" style="width: 100%;">
+
+        </div>
+        <br>
+
+        <div class="container mx-auto bg-dark rounded-2" style="width: 1500px;">
+            <div class="deal-container row justify-content-center mb-2">
+                <h4 style="color: white;">Best Deals on Electronics</h4>
+<!-- carousel slide -->
+                <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <!-- carousel item-1 -->
+                    <div class="carousel-item active">
+                        <div class=" d-flex justify-content-center overflow-visible">
+                            <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/sonyfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Bluetooth Speak..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/washingfront1.png" class="card-img-top mt-2" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Washing Machin..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>20,490</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/samsung-front1 (1).png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            LED TV
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>7,499</b>
+                        </div>
+                    </div>
+                </div>
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/asusfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Laptops
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>19,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/realmebudsfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Wireless Earbuds
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>1,099</b>
+                        </div>
+                    </div>
+                </div>
+                        </div>
+                        
+                    </div>
+                    <!-- carousel item-2 -->
+                    <div class="carousel-item">
+                        <div class=" d-flex justify-content-cente overflow-visible">
+                            <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/asusfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Laptops
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>19,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/realmebudsfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Wireless Earbuds
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>1,099</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/noisewatchfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Smartwatches
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>1,399</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/sonyfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Bluetooth Speak..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/washingfront1.png" class="card-img-top mt-2" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Washing Machin..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>20,490</b>
+                        </div>
+                    </div>
+                </div>
+
+                        </div>
+                
+                    </div>
+                    <!-- carousel item-3 -->
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center overflow-visible">
+                            <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/sonyfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Bluetooth Speak..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/washingfront1.png" class="card-img-top mt-2" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Washing Machin..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>20,490</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/samsung-front1 (1).png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            LED TV
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>7,499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/sonyfront.png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Bluetooth Speak..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 270px;">
+                    <img src="./images/washingfront1.png" class="card-img-top mt-2" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Washing Machin..
+                        </div>
+                        <div class="card-text mb-2">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>20,490</b>
+                        </div>
+                    </div>
+                </div>
+
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                <button button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample" data-bs-slide="prev" style="margin-left: 25px;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+<!-- carousel end -->
+            </div>
+            <br>
+        </div>
+        <br>
+
+        <div class="container bg-dark mx-auto rounded-2" style="width: 1500px;">
+            <div class="deal-container row justify-content-center mb-2">
+                <h4 style="color: white;">Best Deals on Smartphones</h4>
+
+                <!-- carousel start -->
+
+                    <div id="carouselExample1" class="carousel slide">
+                        <div class="carousel-inner">
+                            <!-- carousel-1 -->
+                            <div class="carousel-item active">
+                                <div class="d-flex justify-content-center overflow-visible">
+                                     <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/samsungfront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Galaxy S24 Ultra
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>84,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/iphonefront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            iphone 15 Pro Max
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>68,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/vivofront2.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            vivo V29 Pro
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>38,768</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/redmifront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Redmi Note 13
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>17,499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/oppofront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            oppo Reno 10 5G
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>54,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                                </div>
+                               
+                            </div>
+                            <!-- carousel-2 -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-center overflow-visible">
+                                    <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/motofront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Motorola Edge 40
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>26,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/iphonefront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            iphone 15 Pro Max
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>68,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/vivofront2.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            vivo V29 Pro
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>38,768</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/redmifront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Redmi Note 13
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>17,499</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-2" style="width:200px; height: 280px;">
+                    <img src="./images/oppofront1.png" class="card-img-top mt-3" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            oppo Reno 10 5G
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>54,999</b>
+                        </div>
+                    </div>
+                </div>
+                                </div>          
+                            </div>
+                            <!-- carousel-3 -->
+                            <!-- <div class="carousel-item">
+                                <img src="..." class="d-block w-100" alt="...">
+                            </div> -->
+                        </div>
+                        <button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample1" data-bs-slide="prev" style="margin-left: 1.3rem;">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample1" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+
+                 <!-- carousel end -->
+
+
+            </div>
+            <br>
+        </div>
+        <br>
+
+        <div class="container main-box mx-auto pe-0" style="width: 1500px;">
+            <div class="poster-box row gap-4 mt-1 mx-auto" style="width: 100%;">
+
+                <div class="poster-box-1 inside-container row col-8 bg-dark justify-content-center rounded-2">
+                    <h4 style="color: white;"> Explore New Collections </h4>
+
+                    <!-- carousel start -->
+                     <div id="carouselExample2" class="carousel slide">
+                        <div class="carousel-inner">
+                            <!-- carousel-1 -->
+                            <div class="carousel-item active">
+                                <div class="d-flex justify-content-center overflow-visible">
+                                    <div class="card my-5 mx-2 col-2" style="width:225px;">
+                        <img src="./images/shirt1.jpg" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Striped Print shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 70% Off
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card my-5 mx-2 col-2" style="width: 225px;">
+                        <img src="./images/shirt2 (1).jpg" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Somiari Tobin casual shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 65% Off
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card my-5 mx-2 col-2" style="width:225px;">
+                        <img src="./images/shirt3.jpg" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Colorblock Flab shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 50% Off
+                            </div>
+                        </div>
+                    </div>
+                                </div>
+                                
+                            </div>
+                            <!-- carousel-2 -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-center overflow-visible">
+
+                                    <div class="card my-5 mx-2 col-2" style="width:225px;">
+                        <img src="./images/t-shirt1.png" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Patched Colorblock t-shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 75% Off
+                            </div>
+                        </div>
+                    </div>
+
+                                    <div class="card my-5 mx-2 col-2" style="width:225px;">
+                        <img src="./images/shirt1.jpg" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Striped Print shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 70% Off
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card my-5 mx-2 col-2" style="width: 225px;">
+                        <img src="./images/shirt2 (1).jpg" class="card-img-top mt-4" alt="">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Men Somiari Tobin casual shirts</h6>
+                            </div>
+                            <div class="card-text text-success">
+                                Min. 65% Off
+                            </div>
+                        </div>
+                    </div>
+                                </div>
+
+                                
+
+
+                            </div>
+                            <!-- carousel-3 -->
+                            <!-- <div class="carousel-item">
+                                <img src="..." class="d-block w-100" alt="...">
+                            </div> -->
+                        </div>
+                        <button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample2" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample2" data-bs-slide="next" style="margin-right: 0;">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                     <!-- carousel end-->
+     
+
+                </div>
+
+                <div class="poster-box-2 row mx-auto col-4 p-0">
+                    <img src="./images/side-post.jpg" alt="" style="padding-right: 0; padding-left: 0;">
+                </div>
+
+            </div>
+            <br>
+
+        </div>
+
+
+        <div class="container-2 container mx-auto mt-1 mb-4 bg-dark rounded-2" style="margin-left: 1%;  width: 1500px;">
+
+            <div class="sub-card row justify-content-center mb-2">
+                <h4 style="color: #ffffff;"> Popular Brands </h4>
+                <!-- carousel start -->
+                <div id="carouselExample3" class="carousel slide">
+                    <div class="carousel-inner">
+                        <!-- carousel-1 -->
+                        <div class="carousel-item active">
+                            <div class="d-flex justify-content-center overflow-visible">
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                    <img src="./images/puma1 (1).jpg" class="card-img-top mt-2" alt="">
+                </div>
+
+                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                    <img src="./images/adidas.jpg" class="card-img-top mt-2" alt="">
+                </div>
+
+                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                    <img src="./images/fastrack (1).png" class="card-img-top mt-2" alt="">
+                </div>
+
+                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                    <img src="./images/reebok (1).jpg" class="card-img-top mt-2" alt="">
+                </div>
+
+                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                    <img src="./images/nike2 (1).jpeg" class="card-img-top mt-2" alt="">
+                </div>
+                            </div>
+                        </div>
+                        <!-- carousel-2 -->
+                        <div class="carousel-item">
+                            <div class="d-flex justify-content-center overflow-visible">
+                                
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                                    <img src="./images/jordan (1).jpeg" class="card-img-top mt-2" alt="">
+                                </div>
+
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                                    <img src="./images/nike2 (1).jpeg" class="card-img-top mt-2" alt="">
+                                </div>
+
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                                    <img src="./images/fastrack (1).png" class="card-img-top mt-2" alt="">
+                                </div>
+
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                                    <img src="./images/puma1 (1).jpg" class="card-img-top mt-2" alt="">
+                                </div>
+
+                                <div class="sub-cards card card-item my-2 mx-3 col-3" style="width:200px; height: 200px;">
+                                    <img src="./images/reebok (1).jpg" class="card-img-top mt-2" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- carousel-3 -->
+                        <!-- <div class="carousel-item">
+                            <div class="d-flex justify-content-center">
+
+                            </div>
+                        </div> -->
+                    </div>
+                    <button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample3" data-bs-slide="prev" style="margin-left: 1.3rem;">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample3" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                    <!-- carousel end -->
+                </div>
+
+                
+
+                
+
+            </div>
+            <br>
+
+        </div>
+
+
+        <div class="container mx-auto bg-dark rounded-2" style="width: 1500px;">
+            <div class="deal-container row justify-content-center mb-3">
+                <h4 style="color: white;">Top Deals</h4>
+<!-- carousel start -->
+                <div id="carouselExample4" class="carousel slide">
+                    <div class="carousel-inner">
+                        <!-- carousel-1 -->
+                        <div class="carousel-item active ">
+
+                            <div class="d-flex justify-content-center" style=" gap: 1rem;">
+                                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/office-table (1).jpg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Office Table
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>2,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/bed (1).jpg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Beds
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>5,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/diningseat.2jpeg.jpg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Dining sets
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>6,500</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/tvunits.jpeg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            TV Units
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>2,999</b>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+                        </div>
+<!-- carousel-2 -->
+                        <div class="carousel-item">
+                            <div class="d-flex justify-content-center">
+
+                                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/beanbag (1).png" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Bean Bag Chairs
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>2,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/bed (1).jpg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Beds
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>5,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/diningseat.2jpeg.jpg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            Dining sets
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>6,500</b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mx-3 col-3" style="width:250px; height: 270px;">
+                    <img src="./images/tvunits.jpeg" class="card-img-top mt-1" alt="" style="height: 180px;">
+                    <div class="card-body">
+                        <div class="card-title">
+                            TV Units
+                        </div>
+                        <div class="card-text">
+                            <b style="font-size: 16px; font-weight: 600;">From <i class="fa fa-inr" aria-hidden="true"
+                                    style="font-size: 14px;"></i>2,999</b>
+                        </div>
+                    </div>
+                </div>
+
+                            </div>
+                        </div>
+<!-- carousel-3 -->
+                        <!-- <div class="carousel-item">
+                            <div class="d-flex justify-content-center">
+
+                            </div>
+                        </div> -->
+
+                    </div>
+                    <button class="carousel-control-prev z-0" type="button" data-bs-target="#carouselExample4" data-bs-slide="prev" style="margin-left: 1.3rem;">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next z-0" type="button" data-bs-target="#carouselExample4" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+                <!-- carousel end -->
+
+                
+
+                
+
+            </div>
+            <br>
+        </div>
+        <br>
+
+        <div class="container my-5 my-sm-0">
+            <div class="highlight-services d-flex justify-content-around mx-auto gap-sm-3">
+                <div class=" col-3">
+                    <img src="./images/fast-delivery.svg" alt="" width="100" height="100" class=" d-flex mx-auto">
+                    <p style="font-size: 20px; font-weight: 700; text-align: center;">Fast Delivery</p>
+                </div>
+                <div class=" col-3">
+                    <img src="./images/offer.png" alt="" width="100" height="100" class=" d-flex mx-auto">
+                    <p style="font-size: 20px; font-weight: 700; text-align: center;">Offers Available</p>
+                </div>
+                <div class=" col-3">
+                    <img src="./images/customer-service.png" alt="" width="100" height="100" class=" d-flex mx-auto p-2">
+                    <p style="font-size: 20px; font-weight: 700; text-align: center;">24 x 7 <br> Cusomer Service</p>
+                </div>
+            </div>
+        </div>
+        <br>
+
+        <div class="container-fluid col-12" style=" background-color: #91a3b0 ;">
+            <div class="deal-container row justify-content-center pt-5 mb-3" style="font-size: 14px;">
+
+                <div class=" ms-1 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> ABOUT </div>
+                    <b>Contact Us</b><br>
+                    <b>About Us</b><br>
+                    <b>Careers</b><br>
+                    <b>MiniBazaar Stories</b><br>
+                    <b>Press</b><br>
+                    <b>Corporation Information</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> GROUP COMPANIES </div>
+                    <b>Myntre</b><br>
+                    <b>Cleartrip</b><br>
+                    <b>Shopsy</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> HELP </div>
+                    <b>Payments</b><br>
+                    <b>Shipping</b><br>
+                    <b>Cancellation & Returns</b><br>
+                    <b>FAQ</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> CONSUMER POLICY </div>
+                    <b>Cancellation & Returns</b><br>
+                    <b>Terms Of Use</b><br>
+                    <b>Security</b><br>
+                    <b>Privacy</b><br>
+                    <b>Sitemap</b><br>
+                    <b>Grievance Redressal</b><br>
+                    <b>EPR Compliance</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> Mail Us: </div>
+                    <b style="font-weight: 530;">MiniBazaar Private Limited,</b><br>
+                    <b style="font-weight: 530;">123 Commerce Street,</b><br>
+                    <b style="font-weight: 530;">Tech City, Coimbatore,</b><br>
+                    <b style="font-weight: 530;">Tamilnadu 641001, India</b><br>
+                </div>
+
+                <div class=" mx-2 col-2" style="width:230px; height: 215px;">
+                    <div class="card-title pb-2" style="font-size: 15px;"> Registered Office Address: </div>
+                    <b style="font-weight: 530;">MiniBazaar Private Limited,</b><br>
+                    <b style="font-weight: 530;">123 Commerce Street,</b><br>
+                    <b style="font-weight: 530;">Tech City, Coimbatore,</b><br>
+                    <b style="font-weight: 530;">Tamilnadu 641001, India</b><br>
+                    <b style="font-weight: 530;">Telephone: <a href="#" style="text-decoration: none;">044-21034582</a>
+                        / <a href="#" style="text-decoration: none;">044-02382013</a></b><br>
+                </div>
+
+            </div>
+            <br>
+
+
+            <div class="container-fluid">
+                <div class="row justify-content-center" style="font-size: 14px;">
+                    Copyright © 2025 minibazaar, Inc.
+                </div>
+            </div>
+            <br>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</html>
